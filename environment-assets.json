@@ -1,0 +1,47 @@
+{
+  "tree.glb": {
+    "path": "assets/environment/tree.glb",
+    "bytes": 8294216,
+    "sha256": "c836d84c61586881c90d9f6b5af592b364f51880df4ab907f6cb241fa5a2bce7"
+  },
+  "astra.glb": {
+    "path": "assets/characters/astra.glb",
+    "bytes": 10717928,
+    "sha256": "7bf99d5f9388d3702f4d0defb42ff31ea1205500051a0c61d968f98581a72e3b"
+  },
+  "ruin.glb": {
+    "path": "assets/environment/ruin.glb",
+    "bytes": 8386512,
+    "sha256": "1d77750cf9d862a346611692264947f92c05c2a8ab40f2d68d4559865a19a648"
+  },
+  "crystal.glb": {
+    "path": "assets/environment/crystal.glb",
+    "bytes": 7221924,
+    "sha256": "5a51e3ef8ad9f3396fe33e5a27fced49975cbe44566a4474a1d915119b80d365"
+  },
+  "arch.glb": {
+    "path": "assets/environment/arch.glb",
+    "bytes": 10304588,
+    "sha256": "b45df75d359bcac29a23afd0f0d2f8ad0ac4cc9bfdb6bbb65495cfb1e74ada4a"
+  },
+  "stalactite.glb": {
+    "path": "assets/environment/stalactite.glb",
+    "bytes": 7172368,
+    "sha256": "095f5ed9bb29c58679f21e9affa9c3e8b04998a9cd6beb38595d95b39ceb0137"
+  },
+  "mushroom.glb": {
+    "path": "assets/environment/mushroom.glb",
+    "bytes": 5427992,
+    "sha256": "bf881d49037ceb3ae05082faeb675d0ef53fd71e1ae9d0c51f52d5fb44a65472"
+  },
+  "fern.glb": {
+    "path": "assets/environment/fern.glb",
+    "bytes": 7786756,
+    "sha256": "8ea2069939905655df76d7c48a14dc026e604f7f63736892d0acb1612861c3e9"
+  },
+  "wall.glb": {
+    "path": "assets/environment/wall.glb",
+    "bytes": 8493176,
+    "sha256": "9db9f7d364ab961ec5b04735edf4b9d1f92a211895ef3fb030cd241e68fef8fe"
+  }
+}
