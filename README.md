@@ -1,3 +1,12 @@
+# Goblin v0.2.1.88 — Quest Navigation
+Baseline: Goblin_v0.2.1.87_Regression_Candidate(1).zip
+ZIP SHA-256: 8d1cc7963b6abb7a0a75284b37ba076095f5be6b22d71ecfd4cbb667831d1d0f
+Source SHA-256: 4c2ba1bdc12d8437d7d5f5a27235861a30a8bf6d8c93790241fc64a00774e084
+Story donor: v0.2.1.79 Echoes of the Seal, isolated chapter block.
+Changes: VR Sage home, Game menu, save-slot confirmation, quest journal, compass, local minimap and timed dialogue. Existing wolf/spider GLBs retained byte-for-byte.
+Tests: Node syntax for both scripts, import map JSON, archive CRC and asset equality. No browser or headset runtime verification; 72 FPS unmeasured.
+Deployment: back up current files and saves; upload index.html and assets/ preserving paths; README optional. No GitHub writes or paid calls.
+
 # v0.2.1.87 — Regression candidate
 
 Static release audit of v0.2.1.86. No gameplay changes in this packaging pass.
